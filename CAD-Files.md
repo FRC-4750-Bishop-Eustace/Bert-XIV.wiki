@@ -1,5 +1,3 @@
-(url)CAD Files
-
 # Main Robot
 
 ## Intake Subsystem
