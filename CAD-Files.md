@@ -6,6 +6,8 @@
 [IntakeCutParts.zip](https://github.com/user-attachments/files/24692115/IntakeCutParts.zip)
 
 ## Shooter Subsystem
+[SWYFT and ITKAN FRC Ri3d Shooter v2.step.zip](https://github.com/user-attachments/files/24782905/SWYFT.and.ITKAN.FRC.Ri3d.Shooter.v2.step.zip)
+
 ### Cut Files
 
 ## Climber Subsystem
