@@ -14,6 +14,8 @@ Welcome to the Bert-XIV wiki!
 [Test6Ft6.traj.zip](https://github.com/user-attachments/files/24839599/Test6Ft6.traj.zip)
 [SpinPath7.traj.zip](https://github.com/user-attachments/files/24839995/SpinPath7.traj.zip)
 [Test6Ft8.traj.zip](https://github.com/user-attachments/files/24840055/Test6Ft8.traj.zip)
+[Test6Ft8-2.traj.zip](https://github.com/user-attachments/files/24983437/Test6Ft8-2.traj.zip)
+
 
 
 
