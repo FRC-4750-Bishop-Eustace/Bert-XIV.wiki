@@ -32,6 +32,11 @@ Welcome to the Bert-XIV wiki!
 * Auto Timeout equivalent to the Choreo time
 * OI: Feed Forward Turn - TBD
 
+### Choreo Learnings
+* Max Velocity
+* Max Angular
+* Java - code create
+
 
 
 
