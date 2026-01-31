@@ -3,8 +3,8 @@ Welcome to the Bert-XIV wiki!
 
 # Auto
 
-## Testing
-### First Test
+## Auto Testing
+### Trajectory Files
 [TestPath1.chor.zip](https://github.com/user-attachments/files/24839048/TestPath1.chor.zip)
 [Test6Ft.traj.zip](https://github.com/user-attachments/files/24839099/Test6Ft.traj.zip)
 [Test6Ft2.traj.zip](https://github.com/user-attachments/files/24839426/Test6Ft2.traj.zip)
