@@ -16,6 +16,8 @@ Welcome to the Bert-XIV wiki!
 [Test6Ft8.traj.zip](https://github.com/user-attachments/files/24840055/Test6Ft8.traj.zip)
 [Test6Ft8-2.traj.zip](https://github.com/user-attachments/files/24983437/Test6Ft8-2.traj.zip)
 [NewPath.traj.zip](https://github.com/user-attachments/files/24983584/NewPath.traj.zip)
+[NewPath2.traj.zip](https://github.com/user-attachments/files/24983621/NewPath2.traj.zip)
+
 
 
 ### Test 6 FT 8 v2
