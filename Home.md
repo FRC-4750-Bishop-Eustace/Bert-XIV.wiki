@@ -33,6 +33,8 @@ Welcome to the Bert-XIV wiki!
 ** Trial & Error
 * Auto Timeout equivalent to the Choreo time
 * OI: Feed Forward Turn - TBD
+* PID tuning (Elastic to change dynamically)
+* Dimensions critical for rotation
 
 ### Choreo Learnings
 * Max Velocity
