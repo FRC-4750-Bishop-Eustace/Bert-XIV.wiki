@@ -24,6 +24,12 @@ Welcome to the Bert-XIV wiki!
 ### Test 6 FT 8 v2
 <img width="965" height="482" alt="Screenshot 2026-01-31 at 10 10 50 AM" src="https://github.com/user-attachments/assets/b4528500-3b85-488a-964f-907bbf304eee" />
 
+### Code Parameters
+* Feed Forward kV Drive > 2.2
+* Auto Timeout equivalent to the Choreo time
+* OI: Feed Forward Turn - TBD
+
+
 
 
 
