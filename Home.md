@@ -20,6 +20,8 @@ Welcome to the Bert-XIV wiki!
 [NewPath3.traj.zip](https://github.com/user-attachments/files/24984298/NewPath3.traj.zip)
 [NewPath4.traj.zip](https://github.com/user-attachments/files/24984352/NewPath4.traj.zip)
 [NewPath5.traj.zip](https://github.com/user-attachments/files/24984383/NewPath5.traj.zip)
+[NewPath6.traj.zip](https://github.com/user-attachments/files/24984794/NewPath6.traj.zip)
+
 
 
 
