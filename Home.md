@@ -26,6 +26,7 @@ Welcome to the Bert-XIV wiki!
 
 ### Code Parameters
 * Feed Forward kV Drive > 2.2
+** Trial & Error
 * Auto Timeout equivalent to the Choreo time
 * OI: Feed Forward Turn - TBD
 
