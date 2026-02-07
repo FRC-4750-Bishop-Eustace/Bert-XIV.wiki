@@ -9,6 +9,7 @@
 [SWYFT and ITKAN FRC Ri3d Shooter v2.step.zip](https://github.com/user-attachments/files/24782905/SWYFT.and.ITKAN.FRC.Ri3d.Shooter.v2.step.zip)
 
 ### Cut Files
+[BertShooterPlate.zip](https://github.com/user-attachments/files/25153093/BertShooterPlate.zip)
 
 ## Climber Subsystem
 ### Cut Files
